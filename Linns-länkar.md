@@ -1,4 +1,4 @@
-**JSP, Servlet, Eclipse, Java EE osv. **
+**JSP, Servlet, Eclipse, Java EE osv.**
 * Följer denna tutorial: https://www.udemy.com/course/jsp-and-servlets-for-beginners/learn/lecture/9326672#overview
 
 
