@@ -5,6 +5,8 @@
 * .jsp-sidor
 * Servlets
 * Forms
+* JSTL
+* EL
 * JUnit (3, lära oss lite skillnader jmf med 4 & 5?)
 * Struts
 * WLS
